@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" width="900" height="900">
+  <defs>
+    <radialGradient id="sgBg" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#FFF3D6"/>
+      <stop offset="45%" stop-color="#F6DFB8"/>
+      <stop offset="82%" stop-color="#FAF0DF"/>
+      <stop offset="100%" stop-color="#FDF8EE"/>
+    </radialGradient>
+    <linearGradient id="archGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E7BA56"/>
+      <stop offset="50%" stop-color="#B97D21"/>
+      <stop offset="100%" stop-color="#F1CE75"/>
+    </linearGradient>
+    <linearGradient id="navySherwani" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1D3A70"/>
+      <stop offset="100%" stop-color="#0E1E40"/>
+    </linearGradient>
+    <linearGradient id="redLehenga" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D92638"/>
+      <stop offset="60%" stop-color="#9E1122"/>
+      <stop offset="100%" stop-color="#6B0814"/>
+    </linearGradient>
+    <radialGradient id="fairyGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFE89E" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#FFB84D" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FFB84D" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softBlur" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="900" fill="url(#sgBg)"/>
+
+  <!-- Warm palace glow behind arch -->
+  <ellipse cx="450" cy="400" rx="280" ry="300" fill="url(#fairyGlow)" filter="url(#softBlur)"/>
+
+  <!-- Left & Right Ornate Mughal Pillars -->
+  <g opacity="0.88">
+    <rect x="85" y="130" width="54" height="580" rx="8" fill="#E8C688" stroke="#B68029" stroke-width="2.5"/>
+    <rect x="761" y="130" width="54" height="580" rx="8" fill="#E8C688" stroke="#B68029" stroke-width="2.5"/>
+    <!-- Scalloped Mughal Archway -->
+    <path d="M 112 290 Q 112 120 280 120 Q 375 120 450 75 Q 525 120 620 120 Q 788 120 788 290" fill="none" stroke="url(#archGold)" stroke-width="14" stroke-linecap="round"/>
+    <path d="M 136 290 Q 150 150 295 148 Q 385 148 450 105 Q 515 148 605 148 Q 750 150 764 290" fill="none" stroke="#D19A39" stroke-width="4" stroke-dasharray="10 8"/>
+  </g>
+
+  <!-- Hanging Fairy Light Garlands -->
+  <g>
+    <path d="M 130 170 Q 290 250 450 175 Q 610 250 770 170" fill="none" stroke="#C58B2B" stroke-width="2.5"/>
+    <path d="M 130 220 Q 290 305 450 225 Q 610 305 770 220" fill="none" stroke="#C58B2B" stroke-width="2"/>
+    <!-- Vertical fairy light strands -->
+    <line x1="200" y1="190" x2="200" y2="330" stroke="#D9A13B" stroke-width="1.5" opacity="0.7"/>
+    <line x1="265" y1="210" x2="265" y2="365" stroke="#D9A13B" stroke-width="1.5" opacity="0.7"/>
+    <line x1="635" y1="210" x2="635" y2="365" stroke="#D9A13B" stroke-width="1.5" opacity="0.7"/>
+    <line x1="700" y1="190" x2="700" y2="330" stroke="#D9A13B" stroke-width="1.5" opacity="0.7"/>
+
+    <!-- Glowing bulbs -->
+    <g fill="#FFF5C0">
+      <circle cx="170" cy="188" r="14" fill="url(#fairyGlow)"/><circle cx="170" cy="188" r="5"/>
+      <circle cx="235" cy="208" r="14" fill="url(#fairyGlow)"/><circle cx="235" cy="208" r="5"/>
+      <circle cx="305" cy="212" r="14" fill="url(#fairyGlow)"/><circle cx="305" cy="212" r="5"/>
+      <circle cx="378" cy="198" r="14" fill="url(#fairyGlow)"/><circle cx="378" cy="198" r="5"/>
+      <circle cx="450" cy="176" r="16" fill="url(#fairyGlow)"/><circle cx="450" cy="176" r="6"/>
+      <circle cx="522" cy="198" r="14" fill="url(#fairyGlow)"/><circle cx="522" cy="198" r="5"/>
+      <circle cx="595" cy="212" r="14" fill="url(#fairyGlow)"/><circle cx="595" cy="212" r="5"/>
+      <circle cx="665" cy="208" r="14" fill="url(#fairyGlow)"/><circle cx="665" cy="208" r="5"/>
+      <circle cx="730" cy="188" r="14" fill="url(#fairyGlow)"/><circle cx="730" cy="188" r="5"/>
+
+      <circle cx="200" cy="255" r="12" fill="url(#fairyGlow)"/><circle cx="200" cy="255" r="4"/>
+      <circle cx="200" cy="315" r="12" fill="url(#fairyGlow)"/><circle cx="200" cy="315" r="4"/>
+      <circle cx="265" cy="285" r="12" fill="url(#fairyGlow)"/><circle cx="265" cy="285" r="4"/>
+      <circle cx="265" cy="350" r="12" fill="url(#fairyGlow)"/><circle cx="265" cy="350" r="4"/>
+      <circle cx="635" cy="285" r="12" fill="url(#fairyGlow)"/><circle cx="635" cy="285" r="4"/>
+      <circle cx="635" cy="350" r="12" fill="url(#fairyGlow)"/><circle cx="635" cy="350" r="4"/>
+      <circle cx="700" cy="255" r="12" fill="url(#fairyGlow)"/><circle cx="700" cy="255" r="4"/>
+      <circle cx="700" cy="315" r="12" fill="url(#fairyGlow)"/><circle cx="700" cy="315" r="4"/>
+    </g>
+  </g>
+
+  <!-- Soft floor reflection -->
+  <ellipse cx="450" cy="695" rx="235" ry="26" fill="#D5A664" opacity="0.28" filter="url(#softBlur)"/>
+
+  <!-- Groom in Royal Navy Sherwani (Left) -->
+  <g transform="translate(275, 250)">
+    <!-- Legs -->
+    <path d="M 65 250 L 58 418 L 88 418 L 96 260 Z" fill="#F4EAD5"/>
+    <path d="M 102 260 L 114 418 L 144 418 L 136 250 Z" fill="#EDE0C7"/>
+    <!-- Mojari Shoes -->
+    <ellipse cx="72" cy="422" rx="18" ry="8" fill="#8B5A2B"/>
+    <ellipse cx="130" cy="422" rx="18" ry="8" fill="#8B5A2B"/>
+    <!-- Sherwani Body -->
+    <path d="M 52 125 Q 100 112 148 125 L 156 295 Q 100 308 46 295 Z" fill="url(#navySherwani)"/>
+    <!-- Gold Embroidered Collar & Placket -->
+    <rect x="94" y="122" width="12" height="172" fill="#E6BC5C" opacity="0.85"/>
+    <path d="M 78 122 Q 100 135 122 122" fill="none" stroke="#F0CC73" stroke-width="5"/>
+    <!-- Arm reaching to bride -->
+    <path d="M 142 136 Q 178 182 184 222 L 166 230 Q 154 195 130 165 Z" fill="#183161"/>
+    <!-- Hand -->
+    <circle cx="179" cy="228" r="10" fill="#E3A87D"/>
+    <!-- Left Arm -->
+    <path d="M 56 135 Q 32 190 42 238 L 62 236 Q 55 196 68 160 Z" fill="#183161"/>
+    <circle cx="52" cy="240" r="9" fill="#E3A87D"/>
+    <!-- Neck & Head -->
+    <rect x="88" y="96" width="24" height="28" rx="8" fill="#E3A87D"/>
+    <ellipse cx="102" cy="76" rx="26" ry="30" fill="#E7AE84"/>
+    <!-- Hair & Beard -->
+    <path d="M 76 70 Q 76 38 106 42 Q 130 45 128 70 Q 114 55 96 58 Q 82 60 76 70 Z" fill="#1F1715"/>
+    <path d="M 80 86 Q 102 108 124 85 Q 118 102 102 104 Q 86 102 80 86 Z" fill="#2A1F1C" opacity="0.65"/>
+    <!-- Smile & Eye -->
+    <circle cx="112" cy="72" r="2.6" fill="#231815"/>
+    <path d="M 108 86 Q 116 91 121 85" fill="none" stroke="#9C4D3B" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Bride in Vibrant Red & Gold Lehenga (Right) -->
+  <g transform="translate(465, 268)">
+    <!-- Flowing Red Lehenga Skirt -->
+    <path d="M 65 182 L 132 182 Q 178 310 198 408 Q 100 426 2 408 Q 22 310 65 182 Z" fill="url(#redLehenga)"/>
+    <!-- Gold Lehenga Hem Border & Motifs -->
+    <path d="M 6 394 Q 100 412 194 394 L 198 408 Q 100 426 2 408 Z" fill="#E9BF5B"/>
+    <path d="M 24 345 Q 100 362 176 345" fill="none" stroke="#E9BF5B" stroke-width="3" stroke-dasharray="6 10" opacity="0.8"/>
+    <!-- Red & Gold Dupatta Drape -->
+    <path d="M 75 95 Q 135 120 155 215 Q 162 295 142 355 Q 112 315 110 230 Q 104 165 65 130 Z" fill="#C41628" opacity="0.88" stroke="#F0C762" stroke-width="2.5"/>
+    <!-- Choli (Blouse) -->
+    <path d="M 66 116 Q 98 106 128 116 L 132 176 Q 98 182 64 176 Z" fill="#B81224"/>
+    <path d="M 64 172 L 132 172" stroke="#F1CB6B" stroke-width="4"/>
+    <!-- Extended Arm holding groom's hand -->
+    <path d="M 68 124 Q 25 162 -11 206 L 4 216 Q 36 180 74 148 Z" fill="#E3A87D"/>
+    <!-- Bangles -->
+    <line x1="6" y1="194" x2="18" y2="205" stroke="#F3C95E" stroke-width="5"/>
+    <line x1="12" y1="188" x2="24" y2="199" stroke="#D91E36" stroke-width="3"/>
+    <!-- Neck & Head -->
+    <rect x="86" y="88" width="22" height="28" rx="8" fill="#E3A87D"/>
+    <!-- Necklace -->
+    <path d="M 76 116 Q 97 132 118 116" fill="none" stroke="#F4CD6C" stroke-width="5"/>
+    <ellipse cx="95" cy="70" rx="24" ry="28" fill="#E9B288"/>
+    <!-- Hair & Veil -->
+    <path d="M 72 68 Q 74 36 104 40 Q 128 45 124 85 Q 112 65 98 58 Q 84 54 72 68 Z" fill="#1F1614"/>
+    <!-- Maang Tikka & Jhumka -->
+    <circle cx="80" cy="54" r="3.5" fill="#F6D16B"/>
+    <circle cx="109" cy="82" r="4" fill="#F6D16B"/>
+    <!-- Smile & Eye -->
+    <circle cx="83" cy="68" r="2.4" fill="#231815"/>
+    <path d="M 74 82 Q 80 86 86 81" fill="none" stroke="#B02A37" stroke-width="2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Soft Cream Bottom Fade for Title Readability -->
+  <linearGradient id="bottomFade" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#FAF2E2" stop-opacity="0"/>
+    <stop offset="65%" stop-color="#FAF2E2" stop-opacity="0.72"/>
+    <stop offset="100%" stop-color="#FAF2E2" stop-opacity="0.96"/>
+  </linearGradient>
+  <rect x="0" y="650" width="900" height="250" fill="url(#bottomFade)"/>
+</svg>
