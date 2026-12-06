@@ -126,8 +126,25 @@ export default function Scene3EventCardsDeck({ lang, onToggleLang, onCardChange 
                   <img
                     src={ev.image}
                     alt={ev.title[lang]}
-                    className="w-full h-full object-cover object-center"
+                    className={`w-full h-full object-cover object-center transition-all duration-500 ${
+                      ev.id === 'haldi'
+                        ? 'saturate-125 brightness-105 sepia-[0.12]'
+                        : ev.id === 'roka'
+                        ? 'contrast-[1.03]'
+                        : ''
+                    }`}
                   />
+
+                  {/* Subtle Turmeric Glow for Haldi */}
+                  {ev.id === 'haldi' && (
+                    <div
+                      className="absolute inset-0 pointer-events-none"
+                      style={{
+                        background:
+                          'radial-gradient(circle at 60% 35%, rgba(251, 191, 36, 0.22) 0%, transparent 65%)',
+                      }}
+                    />
+                  )}
 
                   {/* Soft Cream Bottom Vignette for Clean Title Contrast (Matches Video 00:10-00:23) */}
                   <div

@@ -108,7 +108,7 @@ export default function Scene6CountdownRsvpFooter({ lang, onSubmitBell }) {
       <section className="relative py-14 sm:py-18 px-4 border-t border-[#D4AF37]/25">
         <div className="max-w-4xl mx-auto text-center">
           <p className="text-amber-300 text-xs sm:text-sm uppercase tracking-[0.25em] font-cinzel mb-2">
-            🪔 30 • 08 • 2027 🪔
+            🪔 15 • 12 • 2026 🪔
           </p>
           <h2
             className={`text-2xl sm:text-4xl font-bold text-[#FBE5A4] ${

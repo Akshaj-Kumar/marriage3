@@ -143,6 +143,17 @@ export default function Scene1TempleSkyHero({ lang, onStartExplore }) {
             {COUPLE.bride[lang]}
           </motion.h2>
 
+          <motion.div
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.5, duration: 0.8 }}
+            className={`mt-3 px-4 py-1 rounded-full bg-[#1C0B10]/35 backdrop-blur-sm border border-amber-200/45 text-amber-100 text-xs sm:text-sm shadow ${
+              isHi ? 'font-devanagari' : 'font-cinzel tracking-widest uppercase'
+            }`}
+          >
+            {isHi ? '१५ दिसंबर २०२६ • शुभ विवाह' : '15 December 2026 • Shubh Vivah'}
+          </motion.div>
+
           {/* Scroll cue button */}
           <motion.button
             initial={{ opacity: 0, y: 14 }}

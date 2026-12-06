@@ -1,6 +1,7 @@
-import React from 'react';
-import { motion } from 'framer-motion';
-import { COPY, COUPLE } from '../data/weddingData';
+import React, { useState } from 'react';
+import { motion, AnimatePresence } from 'framer-motion';
+import { X, Expand } from 'lucide-react';
+import { COPY, COUPLE, GALLERY_PICS } from '../data/weddingData';
 
 /**
  * Scene 5 (Video 00:27 - 00:29):
@@ -12,6 +13,7 @@ import { COPY, COUPLE } from '../data/weddingData';
 export default function Scene5OurStoryAndFrame({ lang }) {
   const t = COPY[lang];
   const isHi = lang === 'hi';
+  const [lightboxPic, setLightboxPic] = useState(null);
 
   return (
     <section
@@ -226,9 +228,112 @@ export default function Scene5OurStoryAndFrame({ lang }) {
             >
               {COUPLE.groom[lang]} &amp; {COUPLE.bride[lang]}
             </p>
+            <p
+              className={`mt-0.5 text-xs sm:text-sm text-[#7A5230] ${
+                isHi ? 'font-devanagari' : 'font-cormorant italic text-base'
+              }`}
+            >
+              {isHi ? '१५ दिसंबर २०२६ • अयोध्या' : '15 December 2026 • Ayodhya'}
+            </p>
           </motion.div>
         </div>
       </motion.div>
+
+      {/* Sacred Moments & Royal Picture Gallery */}
+      <motion.div
+        initial={{ opacity: 0, y: 28 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true, amount: 0.15 }}
+        transition={{ duration: 0.85 }}
+        className="relative z-10 max-w-5xl mx-auto mt-16 sm:mt-20"
+      >
+        <div className="text-center mb-8">
+          <p className="text-amber-300 text-xs uppercase tracking-[0.28em] font-cinzel mb-1">
+            ✦ {isHi ? 'शुभ झलकियाँ' : 'Sacred Glimpses'} ✦
+          </p>
+          <h3
+            className={`text-2xl sm:text-4xl font-bold text-[#FBE5A4] ${
+              isHi ? 'font-devanagariDisplay' : 'font-cinzel'
+            }`}
+          >
+            {isHi ? 'मंदिर एवं विवाह के पावन दृश्य' : 'Royal Temple & Wedding Gallery'}
+          </h3>
+        </div>
+
+        <div className="grid grid-cols-2 sm:grid-cols-3 gap-3.5 sm:gap-5">
+          {GALLERY_PICS.map((pic) => (
+            <motion.button
+              key={pic.id}
+              type="button"
+              whileHover={{ y: -4, scale: 1.02 }}
+              onClick={() => setLightboxPic(pic)}
+              className="group relative aspect-[4/3] rounded-2xl overflow-hidden border-2 border-[#D4AF37]/60 bg-[#2C050A] shadow-[0_12px_32px_rgba(0,0,0,0.45)] text-left"
+            >
+              <img
+                src={pic.src}
+                alt={pic.title[lang]}
+                className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#240307]/90 via-transparent to-transparent opacity-85 group-hover:opacity-95 transition-opacity" />
+              <span className="absolute top-2.5 right-2.5 p-1.5 rounded-full bg-black/45 text-amber-200 opacity-0 group-hover:opacity-100 transition-opacity">
+                <Expand className="w-3.5 h-3.5" />
+              </span>
+              <div className="absolute inset-x-0 bottom-0 p-3">
+                <p
+                  className={`text-xs sm:text-sm font-semibold text-[#FFF4D2] drop-shadow ${
+                    isHi ? 'font-devanagari' : 'font-cinzel'
+                  }`}
+                >
+                  {pic.title[lang]}
+                </p>
+              </div>
+            </motion.button>
+          ))}
+        </div>
+      </motion.div>
+
+      {/* Gallery Lightbox Modal */}
+      <AnimatePresence>
+        {lightboxPic && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            onClick={() => setLightboxPic(null)}
+            className="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4"
+          >
+            <motion.div
+              initial={{ scale: 0.9, opacity: 0 }}
+              animate={{ scale: 1, opacity: 1 }}
+              exit={{ scale: 0.9, opacity: 0 }}
+              onClick={(e) => e.stopPropagation()}
+              className="relative max-w-3xl w-full rounded-3xl overflow-hidden border-[3px] border-[#D4AF37] bg-[#2B0408] shadow-2xl"
+            >
+              <button
+                onClick={() => setLightboxPic(null)}
+                className="absolute top-3 right-3 z-20 p-2 rounded-full bg-black/60 text-amber-200 hover:bg-black/85"
+                aria-label="Close gallery preview"
+              >
+                <X className="w-5 h-5" />
+              </button>
+              <img
+                src={lightboxPic.src}
+                alt={lightboxPic.title[lang]}
+                className="w-full max-h-[76vh] object-contain bg-[#1B0205]"
+              />
+              <div className="px-6 py-3.5 text-center border-t border-[#D4AF37]/30">
+                <p
+                  className={`text-base sm:text-lg text-[#FBE5A4] font-semibold ${
+                    isHi ? 'font-devanagari' : 'font-cinzel'
+                  }`}
+                >
+                  {lightboxPic.title[lang]}
+                </p>
+              </div>
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </section>
   );
 }

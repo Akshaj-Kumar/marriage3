@@ -1,4 +1,4 @@
-export const WEDDING_DATE_ISO = '2027-08-30T19:30:00+05:30';
+export const WEDDING_DATE_ISO = '2026-12-15T19:30:00+05:30';
 
 export const COUPLE = {
   groom: {
@@ -50,7 +50,7 @@ export const COPY = {
       'Now every tomorrow begins with us two.',
     ],
     countdownTitle: 'Counting Moments to Shubh Vivah',
-    countdownSub: '30 August 2027 • Royal Temple Courtyard, Ayodhya Heritage Palace',
+    countdownSub: '15 December 2026 • Royal Temple Courtyard, Ayodhya Heritage Palace',
     days: 'Days',
     hours: 'Hours',
     minutes: 'Minutes',
@@ -73,7 +73,7 @@ export const COPY = {
       'Our hearts are full of joy knowing you will celebrate with us. We look forward to welcoming you with marigold garlands and warm hospitality!',
     rsvpAgain: 'Update / Add Another Response',
     wishesTitle: 'Warm Wishes & Blessings',
-    footerText: 'Raj & Simran • Shubh Vivah 2027',
+    footerText: 'Raj & Simran • Shubh Vivah • 15 December 2026',
     backToTop: 'Replay Temple Journey',
   },
   hi: {
@@ -106,7 +106,7 @@ export const COPY = {
       'अब हर आने वाला कल शुरू होता है हम दोनों के साथ।',
     ],
     countdownTitle: 'शुभ विवाह के पावन क्षणों की प्रतीक्षा',
-    countdownSub: '30 अगस्त 2027 • श्री राम हेरिटेज पैलेस मंदिर प्रांगण',
+    countdownSub: '15 दिसंबर 2026 • श्री राम हेरिटेज पैलेस मंदिर प्रांगण',
     days: 'दिन',
     hours: 'घंटे',
     minutes: 'मिनट',
@@ -129,7 +129,7 @@ export const COPY = {
       'आपकी उपस्थिति और आशीर्वाद से हमारा यह शुभ उत्सव और भी मंगलमय होगा। गेंदे के फूलों और मंगल गीतों के साथ हम आपके स्वागत की प्रतीक्षा करेंगे!',
     rsvpAgain: 'पुनः विवरण बदलें',
     wishesTitle: 'परिवार और मित्रों के आशीर्वाद',
-    footerText: 'राज और सिमरन • शुभ विवाह २०२७',
+    footerText: 'राज और सिमरन • शुभ विवाह • १५ दिसंबर २०२६',
     backToTop: 'पुनः मंदिर दर्शन प्रारंभ करें',
   },
 };
@@ -138,7 +138,7 @@ export const EVENTS = [
   {
     id: 'roka',
     title: { en: 'Roka', hi: 'रोका' },
-    date: { en: '27 August 2027', hi: '27 अगस्त 2027' },
+    date: { en: '12 December 2026', hi: '12 दिसंबर 2026' },
     time: '11:00 AM - 2:00 PM',
     venue: {
       en: 'Surya Courtyard, Royal Heritage Haveli',
@@ -165,7 +165,7 @@ export const EVENTS = [
   {
     id: 'haldi',
     title: { en: 'Haldi', hi: 'हल्दी' },
-    date: { en: '28 August 2027', hi: '28 अगस्त 2027' },
+    date: { en: '13 December 2026', hi: '13 दिसंबर 2026' },
     time: '10:00 AM - 1:30 PM',
     venue: {
       en: 'Pushpa Vatika, Lotus Courtyard',
@@ -192,7 +192,7 @@ export const EVENTS = [
   {
     id: 'mehndi',
     title: { en: 'Mehndi', hi: 'मेहंदी' },
-    date: { en: '28 August 2027', hi: '28 अगस्त 2027' },
+    date: { en: '13 December 2026', hi: '13 दिसंबर 2026' },
     time: '4:00 PM - 7:30 PM',
     venue: {
       en: 'Kadamba Bagh, Emerald Lawn',
@@ -219,7 +219,7 @@ export const EVENTS = [
   {
     id: 'sangeet',
     title: { en: 'Sangeet', hi: 'संगीत' },
-    date: { en: '29 August 2027', hi: '29 अगस्त 2027' },
+    date: { en: '14 December 2026', hi: '14 दिसंबर 2026' },
     time: '7:30 PM Onwards',
     venue: {
       en: 'Swarna Darbar Hall, Palace Pavilion',
@@ -246,7 +246,7 @@ export const EVENTS = [
   {
     id: 'baraat',
     title: { en: 'Baraat', hi: 'बारात' },
-    date: { en: '30 August 2027', hi: '30 अगस्त 2027' },
+    date: { en: '15 December 2026', hi: '15 दिसंबर 2026' },
     time: '5:30 PM - 7:00 PM',
     venue: {
       en: 'Singha Dwar Royal Entrance Gate',
@@ -273,7 +273,7 @@ export const EVENTS = [
   {
     id: 'wedding',
     title: { en: 'Wedding', hi: 'शुभ विवाह' },
-    date: { en: '30 August 2027', hi: '30 अगस्त 2027' },
+    date: { en: '15 December 2026', hi: '15 दिसंबर 2026' },
     time: '7:30 PM - 11:30 PM',
     venue: {
       en: 'Shri Ram Mandir Mandap Courtyard',
@@ -296,6 +296,39 @@ export const EVENTS = [
     accentBg: 'from-[#FDF2F2] via-[#FAE0DF] to-[#F5C5C3]',
     borderTone: '#C85358',
     mapUrl: 'https://maps.google.com/?q=Ayodhya+India',
+  },
+];
+
+export const GALLERY_PICS = [
+  {
+    id: 'temple',
+    src: './images/temple-hero.jpg',
+    title: { en: 'Shri Ram Heritage Temple', hi: 'श्री राम हेरिटेज मंदिर' },
+  },
+  {
+    id: 'archway',
+    src: './images/courtyard-arch.jpg',
+    title: { en: 'Sacred Ganesha Toran Dwar', hi: 'पावन गणेश तोरण द्वार' },
+  },
+  {
+    id: 'lotus',
+    src: './images/lotus-kalash.jpg',
+    title: { en: 'Kalash & Lotus Courtyard', hi: 'कलश एवं कमल प्रांगण' },
+  },
+  {
+    id: 'mandap',
+    src: './images/mandap-ceremony.jpg',
+    title: { en: 'Divine Varmala Mandap', hi: 'दिव्य वरमाला मंडप' },
+  },
+  {
+    id: 'vows',
+    src: './images/card-wedding.jpg',
+    title: { en: 'Phoolon Ki Varsha', hi: 'फूलों की वर्षा — शुभ विवाह' },
+  },
+  {
+    id: 'portrait',
+    src: './images/couple-portrait.jpg',
+    title: { en: 'Raj & Simran Forever', hi: 'राज और सिमरन — सदा के लिए' },
   },
 ];
 

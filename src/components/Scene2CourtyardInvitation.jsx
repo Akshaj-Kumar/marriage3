@@ -150,7 +150,7 @@ export default function Scene2CourtyardInvitation({ lang }) {
               </div>
 
               {/* Bride Name & Parents */}
-              <div className="mb-6">
+              <div className="mb-5">
                 <h3
                   className={`text-[#3B1806] ${
                     isHi
@@ -167,6 +167,18 @@ export default function Scene2CourtyardInvitation({ lang }) {
                 >
                   {isHi ? COUPLE.bride.parentsHi : COUPLE.bride.parentsEn}
                 </p>
+              </div>
+
+              {/* Auspicious Shubh Vivah Date Badge */}
+              <div className="mb-5 inline-flex items-center gap-2 px-5 py-1.5 rounded-full bg-[#8B1520]/10 border border-[#D4AF37]/70 text-[#8B1520] shadow-sm">
+                <span className="text-sm">🗓️</span>
+                <span
+                  className={`text-xs sm:text-sm font-bold tracking-wide ${
+                    isHi ? 'font-devanagari' : 'font-cinzel'
+                  }`}
+                >
+                  {isHi ? 'शुभ विवाह: 15 दिसंबर 2026' : 'Shubh Vivah: 15 December 2026'}
+                </span>
               </div>
 
               {/* Ornate Golden Separator */}
